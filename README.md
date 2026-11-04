@@ -9,7 +9,7 @@
 ## Requirements
 
 - Go 1.22 or newer when building from source
-- `crwl`, `lapip`, and `crack` installed and available on `PATH`
+- `crwl`, `lapip`, and `crack` installed and available on `PATH` (does automatically install if not present)
 - Chromium or Google Chrome for `crwl`
 
 ## Install
