@@ -1,3 +1,3 @@
-module github.com/ESHAYAT102/wordforge
+module gitlab.local/eshayat/wordforge
 
 go 1.22

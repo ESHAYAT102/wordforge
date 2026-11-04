@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
-repo_url="https://github.com/ESHAYAT102/wordforge.git"
+repo_url="https://gitlab.local/eshayat/wordforge.git"
 binary_name="wordforge"
 install_dir="${XDG_BIN_HOME:-${HOME}/.local/bin}"
 clone_dir=""
@@ -24,9 +24,9 @@ install_repo() {
 }
 
 install_dependencies() {
-  install_repo "crwl" "https://github.com/ESHAYAT102/crwl.git"
-  install_repo "lapip" "https://github.com/ESHAYAT102/lapip.git"
-  install_repo "crack" "https://github.com/ESHAYAT102/crack.git"
+  install_repo "crwl" "https://gitlab.local/eshayat/crwl.git"
+  install_repo "lapip" "https://gitlab.local/eshayat/lapip.git"
+  install_repo "crack" "https://gitlab.local/eshayat/crack.git"
 }
 
 command -v go >/dev/null 2>&1 || { echo "error: Go is required" >&2; exit 1; }

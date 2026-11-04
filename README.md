@@ -17,13 +17,13 @@
 Linux and macOS:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ESHAYAT102/wordforge/main/scripts/install.sh | sh
+curl -fsSL https://gitlab.local/eshayat/wordforge/-/raw/main/scripts/install.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/ESHAYAT102/wordforge/main/scripts/install.ps1 | iex
+irm https://gitlab.local/eshayat/wordforge/-/raw/main/scripts/install.ps1 | iex
 ```
 
 The binary is installed to `~/.local/bin/wordforge` on Linux and macOS, or
@@ -59,7 +59,7 @@ wordlists can be inspected or reused.
 ## Build From Source
 
 ```sh
-git clone https://github.com/ESHAYAT102/wordforge.git
+git clone https://gitlab.local/eshayat/wordforge.git
 cd wordforge
 go build -o wordforge .
 ```
@@ -69,13 +69,13 @@ go build -o wordforge .
 Linux and macOS:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ESHAYAT102/wordforge/main/scripts/uninstall.sh | sh
+curl -fsSL https://gitlab.local/eshayat/wordforge/-/raw/main/scripts/uninstall.sh | sh
 ```
 
 Windows PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/ESHAYAT102/wordforge/main/scripts/uninstall.ps1 | iex
+irm https://gitlab.local/eshayat/wordforge/-/raw/main/scripts/uninstall.ps1 | iex
 ```
 
 ## Responsible Use
