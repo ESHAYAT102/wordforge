@@ -1,13 +1,13 @@
 $ErrorActionPreference = "Stop"
 
-$RepoUrl = "https://gitlab.eshayat.com/eshayat/wordforge.git"
+$RepoUrl = "https://get.eshayat.com/wordforge.git"
 $BinaryName = "wordforge.exe"
 $InstallDir = Join-Path $HOME ".local\bin"
 $CloneDir = $null
 $Dependencies = @(
-    @{ Name = "crwl"; Url = "https://gitlab.eshayat.com/eshayat/crwl.git" },
-    @{ Name = "lapip"; Url = "https://gitlab.eshayat.com/eshayat/lapip.git" },
-    @{ Name = "crack"; Url = "https://gitlab.eshayat.com/eshayat/crack.git" }
+    @{ Name = "crwl"; Url = "https://get.eshayat.com/crwl.git" },
+    @{ Name = "lapip"; Url = "https://get.eshayat.com/lapip.git" },
+    @{ Name = "crack"; Url = "https://get.eshayat.com/crack.git" }
 )
 
 if (-not (Get-Command go -ErrorAction SilentlyContinue)) { throw "Go is required to install wordforge" }
